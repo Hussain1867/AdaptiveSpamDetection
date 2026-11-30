@@ -60,3 +60,65 @@ not an evaluation of final model accuracy.
 - Local LLM selection.
 - GPU acceleration testing.
 - External hard drive configuration.
+
+## Session 2 - Research and Data Preparation
+
+Date: 30 November 2026
+
+### Work completed
+
+* Created six research subfolders.
+* Collected two academic research papers.
+* Created preliminary research notes.
+* Downloaded the UCI SMS Spam Collection.
+* Conducted exploratory data analysis.
+* Investigated dataset loading discrepancies.
+* Developed a reusable data-cleaning program.
+* Removed 403 exact duplicate records.
+* Independently verified the cleaned dataset.
+* Created and updated the dataset quality report.
+* Configured and verified GitHub file exclusions.
+
+### Verified results
+
+Original dataset: 5574 messages
+Cleaned dataset: 5171 messages
+Ham: 4518
+Spam: 653
+Remaining exact duplicates: 0
+Invalid labels: 0
+Empty messages: 0
+
+### Technical issues resolved
+
+ISSUE-005: Incorrect dataset loading.
+ISSUE-006: Exact duplicate records.
+
+### Learning outcomes
+
+* Pandas data analysis
+* Data parsing and validation
+* Dataset cleaning
+* Data leakage prevention
+* Reusable Python programming
+* Git repository protection
+
+### Limitations
+
+The dataset is historical and imbalanced.
+Near-duplicate messages require investigation.
+Academic research notes require personal review.
+No production classifier has been trained yet.
+
+AI assistance was used for code drafting,
+technical guidance and preliminary research notes.
+
+### Next steps
+
+* Synchronize eligible files with GitHub.
+* Create a miniature learning dataset.
+* Understand text preprocessing.
+* Implement TF-IDF feature extraction.
+* Develop a Naive Bayes classifier.
+* Continue academic research.
+

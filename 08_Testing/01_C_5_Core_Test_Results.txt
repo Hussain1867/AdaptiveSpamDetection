@@ -1,0 +1,15 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- C:\AI_Projects\AdaptiveSpamDetection\05_Development\.venv\Scripts\python.exe
+rootdir: C:\AI_Projects\AdaptiveSpamDetection
+collecting ... collected 8 items
+
+08_Testing/test_core_environment.py::test_numpy PASSED                   [ 12%]
+08_Testing/test_core_environment.py::test_pandas PASSED                  [ 25%]
+08_Testing/test_core_environment.py::test_sklearn PASSED                 [ 37%]
+08_Testing/test_core_environment.py::test_joblib PASSED                  [ 50%]
+08_Testing/test_core_environment.py::test_matplotlib PASSED              [ 62%]
+08_Testing/test_core_environment.py::test_sqlite PASSED                  [ 75%]
+08_Testing/test_core_environment.py::test_pytest PASSED                  [ 87%]
+08_Testing/test_core_environment.py::test_requests PASSED                [100%]
+
+============================== 8 passed in 6.18s ==============================

@@ -1,0 +1,4 @@
+model,accuracy,precision,recall,f1_score,true_negatives,false_positives,false_negatives,true_positives
+Majority Baseline,0.8735483870967742,0.0,0.0,0.0,677,0,98,0
+Naive Bayes,0.952258064516129,1.0,0.6224489795918368,0.7672955974842768,677,0,37,61
+Logistic Regression,0.9716129032258064,0.9871794871794872,0.7857142857142857,0.875,676,1,21,77

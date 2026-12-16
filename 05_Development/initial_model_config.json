@@ -1,0 +1,9 @@
+{
+    "model_version": "v1",
+    "model_name": "Weighted Logistic Regression",
+    "model_path": "06_Datasets/full_weighted_logistic_regression.joblib",
+    "threshold": 0.60,
+    "positive_label": "spam",
+    "negative_label": "ham",
+    "max_validation_false_positive_rate": 0.01
+}

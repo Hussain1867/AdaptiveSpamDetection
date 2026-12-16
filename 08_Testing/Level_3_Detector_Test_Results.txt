@@ -1,0 +1,17 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- C:\AI_Projects\AdaptiveSpamDetection\05_Development\.venv\Scripts\python.exe
+rootdir: C:\AI_Projects\AdaptiveSpamDetection
+collecting ... collected 10 items
+
+08_Testing/test_spam_detector.py::test_configuration PASSED              [ 10%]
+08_Testing/test_spam_detector.py::test_spam_prediction PASSED            [ 20%]
+08_Testing/test_spam_detector.py::test_ham_prediction PASSED             [ 30%]
+08_Testing/test_spam_detector.py::test_threshold_logic PASSED            [ 40%]
+08_Testing/test_spam_detector.py::test_invalid_input[] PASSED            [ 50%]
+08_Testing/test_spam_detector.py::test_invalid_input[   ] PASSED         [ 60%]
+08_Testing/test_spam_detector.py::test_invalid_input[None] PASSED        [ 70%]
+08_Testing/test_spam_detector.py::test_invalid_input[123] PASSED         [ 80%]
+08_Testing/test_spam_detector.py::test_model_reload PASSED               [ 90%]
+08_Testing/test_spam_detector.py::test_validation_results PASSED         [100%]
+
+============================= 10 passed in 3.52s ==============================

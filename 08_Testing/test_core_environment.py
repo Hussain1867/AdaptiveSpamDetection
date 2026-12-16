@@ -1,3 +1,6 @@
+# Purpose: Verify the functionality of core project libraries and development dependencies.
+# Use small controlled examples and temporary resources without modifying project datasets.
+
 import numpy as np
 import pandas as pd
 import joblib
@@ -74,7 +77,7 @@ def test_joblib(tmp_path):
     assert loaded.predict(["Win cash"])[0] == "spam"
 
 
-# TEST 5: Matplotlib
+# TEST 5: Verify graph creation using a temporary output file
 def test_matplotlib(tmp_path):
     path = tmp_path / "test_graph.png"
 
@@ -88,7 +91,7 @@ def test_matplotlib(tmp_path):
     assert path.stat().st_size > 0
 
 
-# TEST 6: SQLite
+# TEST 6: Verify database operations using an in-memory database
 def test_sqlite():
     conn = sqlite3.connect(":memory:")
 
@@ -120,7 +123,7 @@ def test_pytest():
         1 / 0
 
 
-# TEST 8: Requests
+# TEST 8: Verify HTTP requests using a local test server
 def test_requests():
 
     class Handler(BaseHTTPRequestHandler):
